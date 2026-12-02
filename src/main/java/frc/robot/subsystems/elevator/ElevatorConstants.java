@@ -13,6 +13,13 @@ public final class ElevatorConstants {
   public static final double DRUM_RADIUS_METERS = 0.025;
   public static final double GEARING = 11.25;
   public static final double CARRIAGE_MASS_KG = 8.0;
+  public static final double STATOR_CURRENT_LIMIT = 30.0;
+  public static final double SUPPLY_CURRENT_LIMIT = 30.0;
+  public static final double VELOCITY_LIMIT_METERS_PER_SECOND = 1.2;
+  
+  public static final double ACCELERATION_LIMIT_METERS_PER_SECOND_SQUARED = 2.0;
+  public static final double VOLTAGE_LIMIT = 12.0;
+
   public static final double K_P = 8.0;
   public static final double K_I = 0.0;
   public static final double K_D = 0.0;
