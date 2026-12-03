@@ -4,8 +4,12 @@
 
 package frc.robot.subsystems.elevator;
 
+import org.littletonrobotics.junction.AutoLog;
+
 public interface ElevatorIO {
-  class ElevatorIOInputs {
+
+  @AutoLog
+  public class ElevatorIOInputs {
     public double positionMeters;
     public double velocityMetersPerSecond;
     public double voltage;

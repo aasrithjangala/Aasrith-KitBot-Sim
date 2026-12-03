@@ -20,7 +20,7 @@ public final class ElevatorConstants {
   public static final double ACCELERATION_LIMIT_METERS_PER_SECOND_SQUARED = 2.0;
   public static final double VOLTAGE_LIMIT = 12.0;
 
-  public static final double K_P = 8.0;
+  public static final double K_P = 5.0;
   public static final double K_I = 0.0;
   public static final double K_D = 0.0;
   public static final double K_G = 0.5;
